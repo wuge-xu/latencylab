@@ -1,0 +1,9 @@
+{
+  "name": "latencylab",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Interactive LLM & API Benchmark Diff Studio with SVG Pareto Frontiers",
+  "scripts": {
+    "test": "node --test tests/stats.test.mjs"
+  }
+}
