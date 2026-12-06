@@ -1,3 +1,6 @@
+> **Try Live Browser LLM Latency (P95/P99) & Token Cost Calculator (Zero Install, 100% Client-Side):** https://wuge-xu.github.io/latency-calc.html
+> **Commercial LLM LatencyLab + OpenAgentic Desk Kit ($15):** https://chatterbox457.gumroad.com/l/zcmez
+
 # LatencyLab — Interactive LLM & API Benchmark Diff Studio
 
 
