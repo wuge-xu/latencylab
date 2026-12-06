@@ -1,5 +1,8 @@
 # LatencyLab — Interactive LLM & API Benchmark Diff Studio
 
+
+> **Pro Commercial Kits & Support**: Looking for ready-to-deploy ZIP bundles, pre-verified test suites, and commercial-use templates? Check out our [Gumroad Engineering Store](https://chatterbox457.gumroad.com) ([\PLE-VerifyPro Suite\](https://chatterbox457.gumroad.com/l/nszjie) · [\Python Automation & Data QA Kit\](https://chatterbox457.gumroad.com/l/yuapxa)) or support on [Ko-fi](https://ko-fi.com/wugexu).
+
 > **Silicon Valley Buildathon Submission** — Zero-backend latency waterfall, cost/p95 Pareto frontier visualizer, and CI regression gate for AI engineering teams.
 
 ## Live Demo
